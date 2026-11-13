@@ -1,0 +1,144 @@
+{
+  "architecture": "ResNet-18 (Transfer Learning: layer4 + custom head fine-tuned)",
+  "dataset": "HuggingFace Hemg/Brain-Tumor-MRI-Dataset (stratified 70/15/15 split)",
+  "split_sizes": {
+    "train": 560,
+    "val": 120,
+    "test": 120
+  },
+  "epochs": 8,
+  "training_seconds": 272.7,
+  "best_val_accuracy": 0.8667,
+  "test_accuracy": 0.9667,
+  "test_macro_f1": 0.9664,
+  "test_loss": 0.1419,
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      27,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      29,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      30
+    ]
+  ],
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "classification_report": {
+    "glioma": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1-score": 0.967741935483871,
+      "support": 30.0
+    },
+    "meningioma": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9,
+      "f1-score": 0.9310344827586207,
+      "support": 30.0
+    },
+    "notumor": {
+      "precision": 0.9666666666666667,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9666666666666667,
+      "support": 30.0
+    },
+    "pituitary": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "accuracy": 0.9666666666666667,
+    "macro avg": {
+      "precision": 0.9671130952380953,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9663607712272896,
+      "support": 120.0
+    },
+    "weighted avg": {
+      "precision": 0.9671130952380953,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9663607712272896,
+      "support": 120.0
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8039,
+      "train_acc": 0.7071,
+      "val_loss": 0.6387,
+      "val_acc": 0.7417
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3283,
+      "train_acc": 0.8875,
+      "val_loss": 0.7205,
+      "val_acc": 0.7333
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1715,
+      "train_acc": 0.9429,
+      "val_loss": 0.6316,
+      "val_acc": 0.7833
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.118,
+      "train_acc": 0.9643,
+      "val_loss": 0.5373,
+      "val_acc": 0.8417
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0709,
+      "train_acc": 0.9804,
+      "val_loss": 0.5004,
+      "val_acc": 0.8583
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0938,
+      "train_acc": 0.9732,
+      "val_loss": 0.4794,
+      "val_acc": 0.8667
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0395,
+      "train_acc": 0.9875,
+      "val_loss": 0.4455,
+      "val_acc": 0.85
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0573,
+      "train_acc": 0.9839,
+      "val_loss": 0.4453,
+      "val_acc": 0.8583
+    }
+  ]
+}
